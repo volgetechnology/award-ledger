@@ -50,53 +50,6 @@
       ]
     },
     {
-      "id": 74,
-      "tenderNumber": "5997/2026",
-      "customId": "MNQ-5997/2026",
-      "subject": "SUPPLY OF DRUGS (BELZUTIFAN 40MG TABLET)-DSD(DP 4255703/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-11-26",
-      "sentAt": "2026-11-26T11:31:23.000Z",
-      "awardedAmountQar": 328500,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/662252",
-      "takeaway": "Only one company bid, so this contract had no competition.",
-      "messageSent": "🏆 *TENDER AWARDED* — 5997/2026\n\n*Tender title:*\nSUPPLY OF DRUGS (BELZUTIFAN 40MG TABLET)-DSD(DP 4255703/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 26/11/2026\n*Awarded amount:* QAR 328,500\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. AHMED KHALIL AL-BAKER AND SONS — QAR 328,500\n\n*Technically opened companies:* (1)\n1. AHMED KHALIL AL-BAKER AND SONS\n\n*Financially opened companies:* (1)\n1. AHMED KHALIL AL-BAKER AND SONS — QAR 328,500\n\n💡 Only one company bid, so this contract had no competition.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/74",
-      "participants": [
-        {
-          "company": "AHMED KHALIL AL-BAKER AND SONS",
-          "cr": "124117",
-          "stage": "awarded",
-          "approvedValueQar": 328500,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "AHMED KHALIL AL-BAKER AND SONS",
-          "cr": "124117",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "AHMED KHALIL AL-BAKER AND SONS",
-          "cr": "124117",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 328500,
-          "localValueRatio": null,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "id": 73,
       "tenderNumber": "4535/2026",
       "customId": "MNQ-4535/2026",
@@ -397,53 +350,6 @@
           "approvedValueQar": null,
           "proposalAmountQar": 858680.3,
           "localValueRatio": 16.71,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "tenderNumber": "5715/2026",
-      "customId": "MNQ-5715/2026",
-      "subject": "Supply of Drugs NINTEDANIB 100 MG TABLET OR CAPSULE(DP/4239061/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-11-15",
-      "sentAt": "2026-11-15T11:31:20.000Z",
-      "awardedAmountQar": 2337726,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/661970",
-      "takeaway": "Only one bidder competed, so competition was extremely limited.",
-      "messageSent": "🏆 *TENDER AWARDED* — 5715/2026\n\n*Tender title:*\nSupply of Drugs NINTEDANIB 100 MG TABLET OR CAPSULE(DP/4239061/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 15/11/2026\n*Awarded amount:* QAR 2,337,726\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. INTERNATIONAL MEDICAL COMPANY — QAR 2,337,726\n\n*Technically opened companies:* (1)\n1. INTERNATIONAL MEDICAL COMPANY\n\n*Financially opened companies:* (1)\n1. INTERNATIONAL MEDICAL COMPANY — QAR 2,337,726\n\n💡 Only one bidder competed, so competition was extremely limited.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/69",
-      "participants": [
-        {
-          "company": "INTERNATIONAL MEDICAL COMPANY",
-          "cr": "28606",
-          "stage": "awarded",
-          "approvedValueQar": 2337726,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "INTERNATIONAL MEDICAL COMPANY",
-          "cr": "28606",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "INTERNATIONAL MEDICAL COMPANY",
-          "cr": "28606",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 2337726,
-          "localValueRatio": null,
           "excluded": false
         }
       ]
@@ -1104,53 +1010,6 @@
       ]
     },
     {
-      "id": 60,
-      "tenderNumber": "2259/2026",
-      "customId": "MNQ-2259/2026",
-      "subject": "Three (3) Years Comprehensive Maintenance Service Contract for the CT Scanner (Computed Tomography Scanner)",
-      "ministry": "Aspire Zone",
-      "tenderType": "Public Tender",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-11-03",
-      "sentAt": "2026-11-10T11:34:42.000Z",
-      "awardedAmountQar": 1651315,
-      "tenderBondQar": 30000,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/658513",
-      "takeaway": "Only one bidder competed, so the field for CT scanner maintenance is very thin.",
-      "messageSent": "🏆 *TENDER AWARDED* — 2259/2026\n\n*Tender title:*\nThree (3) Years Comprehensive Maintenance Service Contract for the CT Scanner (Computed Tomography Scanner)\n\n*Ministry:* Aspire Zone\n*Awarded date:* 03/11/2026\n*Awarded amount:* QAR 1,651,315\n*Tender bond:* QAR 30,000\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. Ali Bin Ali Medical — QAR 1,651,315\n\n*Technically opened companies:* (1)\n1. Ali Bin Ali Medical\n\n*Financially opened companies:* (1)\n1. Ali Bin Ali Medical — QAR 1,651,315\n\n💡 Only one bidder competed, so the field for CT scanner maintenance is very thin.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/60",
-      "participants": [
-        {
-          "company": "Ali Bin Ali Medical",
-          "cr": "103975",
-          "stage": "awarded",
-          "approvedValueQar": 1651315,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Ali Bin Ali Medical",
-          "cr": "103975",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Ali Bin Ali Medical",
-          "cr": "103975",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 1651315,
-          "localValueRatio": 18.36,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "id": 59,
       "tenderNumber": "4129/2026",
       "customId": "MNQ-4129/2026",
@@ -1295,53 +1154,6 @@
           "proposalAmountQar": 1173152.18,
           "localValueRatio": null,
           "excluded": true
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "tenderNumber": "5471/2026",
-      "customId": "MNQ-5471/2026",
-      "subject": "SUPPLY OF DRUGS(VARENICLINE 1MG MAINTENANCE PACK (28x2TAB) OR (14x4TAB), VARENICLINE STARTER PACK (11 TABLETS OF 0.5MG AND 42 TABLETS OF 1MG) OR (11 TABLETS OF 0.5MG AND 14 TABLETS OF 1MG))-(DP/4219161/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-11-02",
-      "sentAt": "2026-11-02T11:36:01.000Z",
-      "awardedAmountQar": 229658,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/661725",
-      "takeaway": "Only one bidder competed, so the field for this drug supply is thin.",
-      "messageSent": "🏆 *TENDER AWARDED* — 5471/2026\n\n*Tender title:*\nSUPPLY OF DRUGS(VARENICLINE 1MG MAINTENANCE PACK (28x2TAB) OR (14x4TAB), VARENICLINE STARTER PACK (11 TABLETS OF 0.5MG AND 42 TABLETS OF 1MG) OR (11 TABLETS OF 0.5MG AND 14 TABLETS OF 1MG))-(DP/4219161/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 02/11/2026\n*Awarded amount:* QAR 229,658\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. Ebn Sina Medical — QAR 229,658\n\n*Technically opened companies:* (1)\n1. Ebn Sina Medical\n\n*Financially opened companies:* (1)\n1. Ebn Sina Medical — QAR 229,658\n\n💡 Only one bidder competed, so the field for this drug supply is thin.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/57",
-      "participants": [
-        {
-          "company": "Ebn Sina Medical",
-          "cr": "96548",
-          "stage": "awarded",
-          "approvedValueQar": 229658,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Ebn Sina Medical",
-          "cr": "96548",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Ebn Sina Medical",
-          "cr": "96548",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 229658,
-          "localValueRatio": null,
-          "excluded": false
         }
       ]
     },
@@ -2299,53 +2111,6 @@
       ]
     },
     {
-      "id": 43,
-      "tenderNumber": "5059/2026",
-      "customId": "MNQ-5059/2026",
-      "subject": "SUPPLY OF DRUGS(BRENSOCATIB 25MG TABLET)-(DP/(4221959/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-10-06",
-      "sentAt": "2026-10-06T11:31:33.000Z",
-      "awardedAmountQar": 264960,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/661313",
-      "takeaway": "Only one company bid, so there was no competition.",
-      "messageSent": "🏆 *TENDER AWARDED* — 5059/2026\n\n*Tender title:*\nSUPPLY OF DRUGS(BRENSOCATIB 25MG TABLET)-(DP/(4221959/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 06/10/2026\n*Awarded amount:* QAR 264,960\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. DOHA DRUG STORE — QAR 264,960\n\n*Technically opened companies:* (1)\n1. DOHA DRUG STORE\n\n*Financially opened companies:* (1)\n1. DOHA DRUG STORE — QAR 264,960\n\n💡 Only one company bid, so there was no competition.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/43",
-      "participants": [
-        {
-          "company": "DOHA DRUG STORE",
-          "cr": "14993",
-          "stage": "awarded",
-          "approvedValueQar": 264960,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "DOHA DRUG STORE",
-          "cr": "14993",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "DOHA DRUG STORE",
-          "cr": "14993",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 264960,
-          "localValueRatio": null,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "id": 42,
       "tenderNumber": "5032/2026",
       "customId": "MNQ-5032/2026",
@@ -2916,53 +2681,6 @@
       ]
     },
     {
-      "id": 36,
-      "tenderNumber": "4825/2026",
-      "customId": "MNQ-4825/2026",
-      "subject": "SUPPLY OF DRUGS(IVOSIDENIB 250MG TABLET)(DP/4190957/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-09-24",
-      "sentAt": "2026-09-24T11:43:12.000Z",
-      "awardedAmountQar": 580350,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/661079",
-      "takeaway": "No competition existed for this QAR 580k drug supply contract.",
-      "messageSent": "🏆 *TENDER AWARDED* — 4825/2026\n\n*Tender title:*\nSUPPLY OF DRUGS(IVOSIDENIB 250MG TABLET)(DP/4190957/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 24/09/2026\n*Awarded amount:* QAR 580,350\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. Ebn Sina Medical — QAR 580,350\n\n*Technically opened companies:* (1)\n1. Ebn Sina Medical\n\n*Financially opened companies:* (1)\n1. Ebn Sina Medical — QAR 580,350\n\n💡 No competition existed for this QAR 580k drug supply contract.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/36",
-      "participants": [
-        {
-          "company": "Ebn Sina Medical",
-          "cr": "96548",
-          "stage": "awarded",
-          "approvedValueQar": 580350,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Ebn Sina Medical",
-          "cr": "96548",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Ebn Sina Medical",
-          "cr": "96548",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 580350,
-          "localValueRatio": null,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "id": 35,
       "tenderNumber": "2500/2026",
       "customId": "MNQ-2500/2026",
@@ -3472,53 +3190,6 @@
       ]
     },
     {
-      "id": 28,
-      "tenderNumber": "4684/2026",
-      "customId": "MNQ-4684/2026",
-      "subject": "SUPPLY OF DRUG ( AMERICAN HOUSE DUST MITE (D. FARINAE) & EUROPEAN HOUSE DUST MITE (D. PTERONYSSINUS) 100IR (3 TAB ) + 300IR ( 28 TAB ) SUBLINGUAL TABLETS INITIATION PACK (ACTAIR))-(DP/4192338/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-09-16",
-      "sentAt": "2026-09-16T11:31:12.000Z",
-      "awardedAmountQar": 304920,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/660938",
-      "takeaway": "This tender had only one bidder, meaning no competition existed for this contract.",
-      "messageSent": "🏆 *TENDER AWARDED* — 4684/2026\n\n*Tender title:*\nSUPPLY OF DRUG ( AMERICAN HOUSE DUST MITE (D. FARINAE) & EUROPEAN HOUSE DUST MITE (D. PTERONYSSINUS) 100IR (3 TAB ) + 300IR ( 28 TAB ) SUBLINGUAL TABLETS INITIATION PACK (ACTAIR))-(DP/4192338/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 16/09/2026\n*Awarded amount:* QAR 304,920\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. Barzan Medical Supplies — QAR 304,920\n\n*Technically opened companies:* (1)\n1. Barzan Medical Supplies\n\n*Financially opened companies:* (1)\n1. Barzan Medical Supplies — QAR 304,920\n\n💡 This tender had only one bidder, meaning no competition existed for this contract.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/28",
-      "participants": [
-        {
-          "company": "Barzan Medical Supplies",
-          "cr": "38910",
-          "stage": "awarded",
-          "approvedValueQar": 304920,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Barzan Medical Supplies",
-          "cr": "38910",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "Barzan Medical Supplies",
-          "cr": "38910",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 304920,
-          "localValueRatio": 28.95,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "id": 27,
       "tenderNumber": "1097/2026",
       "customId": "MNQ-1097/2026",
@@ -3774,53 +3445,6 @@
           "approvedValueQar": null,
           "proposalAmountQar": 341530,
           "localValueRatio": 23.56,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "tenderNumber": "4621/2026",
-      "customId": "MNQ-4621/2026",
-      "subject": "SUPPLY OF DRUGS(BELZUTIFAN 40MG TABLET)(DP/4181911/2026)",
-      "ministry": "Hamad Medical Corporation",
-      "tenderType": "Direct Agreement",
-      "sector": "Suppliers / Service Providers",
-      "awardedDate": "2026-09-10",
-      "sentAt": "2026-09-10T11:36:13.000Z",
-      "awardedAmountQar": 219000,
-      "tenderBondQar": null,
-      "participantCount": 1,
-      "awardedCount": 1,
-      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/660875",
-      "takeaway": "One bidder won the contract, meaning no competition.",
-      "messageSent": "🏆 *TENDER AWARDED* — 4621/2026\n\n*Tender title:*\nSUPPLY OF DRUGS(BELZUTIFAN 40MG TABLET)(DP/4181911/2026)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 10/09/2026\n*Awarded amount:* QAR 219,000\n*Total bidders:* 1 company\n\n*Awarded companies:* (1)\n1. AHMED KHALIL AL-BAKER AND SONS — QAR 219,000\n\n*Technically opened companies:* (1)\n1. AHMED KHALIL AL-BAKER AND SONS\n\n*Financially opened companies:* (1)\n1. AHMED KHALIL AL-BAKER AND SONS — QAR 219,000\n\n💡 One bidder won the contract, meaning no competition.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/23",
-      "participants": [
-        {
-          "company": "AHMED KHALIL AL-BAKER AND SONS",
-          "cr": "124117",
-          "stage": "awarded",
-          "approvedValueQar": 219000,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "AHMED KHALIL AL-BAKER AND SONS",
-          "cr": "124117",
-          "stage": "technical",
-          "approvedValueQar": null,
-          "proposalAmountQar": null,
-          "localValueRatio": null,
-          "excluded": false
-        },
-        {
-          "company": "AHMED KHALIL AL-BAKER AND SONS",
-          "cr": "124117",
-          "stage": "financial",
-          "approvedValueQar": null,
-          "proposalAmountQar": 219000,
-          "localValueRatio": 6.49,
           "excluded": false
         }
       ]
