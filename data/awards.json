@@ -1,7 +1,804 @@
 {
-  "generatedAt": "2026-11-26T11:32:45.393Z",
+  "generatedAt": "2026-12-10T11:31:26.405Z",
   "source": "Monaqasat (Qatar MOF)",
   "awards": [
+    {
+      "id": 84,
+      "tenderNumber": "4019/2026",
+      "customId": "MNQ-4019/2026",
+      "subject": "VxRail and VMWare Backup Infrastructure License and Support Renewal",
+      "ministry": "Ministry of Commerce and Industry",
+      "tenderType": "Public Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-09",
+      "sentAt": "2026-12-10T11:31:26.000Z",
+      "awardedAmountQar": 14447430,
+      "tenderBondQar": 217200,
+      "participantCount": 4,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/660273",
+      "takeaway": "Diyar Middle East won 8% cheaper than the best losing bid, indicating strong price competitiveness.",
+      "messageSent": "🏆 *TENDER AWARDED* — 4019/2026\n\n*Tender title:*\nVxRail and VMWare Backup Infrastructure License and Support Renewal\n\n*Ministry:* Ministry of Commerce and Industry\n*Awarded date:* 09/12/2026\n*Awarded amount:* QAR 14,447,430\n*Tender bond:* QAR 217,200\n*Total bidders:* 4 companies\n\n*Awarded companies:* (1)\n1. Diyar middle East — QAR 14,447,430\n\n*Technically opened companies:* (4)\n1. QATAR DATAMATION SYSTEM\n2. ADVANCED BUSINESS COMPUTING W.L.L\n3. MANNAI TECHNOLOGIES\n4. Diyar middle East\n\n*Financially opened companies:* (4)\n1. Diyar middle East — QAR 14,447,430\n2. QATAR DATAMATION SYSTEM — QAR 15,648,780\n3. ADVANCED BUSINESS COMPUTING W.L.L — QAR 16,280,260\n4. MANNAI TECHNOLOGIES — QAR 19,030,000\n\n💡 Diyar Middle East won 8% cheaper than the best losing bid, indicating strong price competitiveness.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/84",
+      "participants": [
+        {
+          "company": "Diyar middle East",
+          "cr": "40022",
+          "stage": "awarded",
+          "approvedValueQar": 14447430,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR DATAMATION SYSTEM",
+          "cr": "15928",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ADVANCED BUSINESS COMPUTING W.L.L",
+          "cr": "35384",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Diyar middle East",
+          "cr": "40022",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR DATAMATION SYSTEM",
+          "cr": "15928",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 15648780,
+          "localValueRatio": 19.11,
+          "excluded": false
+        },
+        {
+          "company": "ADVANCED BUSINESS COMPUTING W.L.L",
+          "cr": "35384",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 16280260,
+          "localValueRatio": 15.54,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 19030000,
+          "localValueRatio": 87.97,
+          "excluded": false
+        },
+        {
+          "company": "Diyar middle East",
+          "cr": "40022",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 14447430,
+          "localValueRatio": 40.67,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "tenderNumber": "3764/2026",
+      "customId": "MNQ-3764/2026",
+      "subject": "Upgrade of the CCTV System at Aisha Bint Hamad Al-Attiyah Hospital / H.M.C./MTCS/518/2025 (RE-TENDER)",
+      "ministry": "Hamad Medical Corporation",
+      "tenderType": "Public Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-08",
+      "sentAt": "2026-12-09T11:51:15.000Z",
+      "awardedAmountQar": 398123,
+      "tenderBondQar": 22000,
+      "participantCount": 6,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/660018",
+      "takeaway": "",
+      "messageSent": "🏆 *TENDER AWARDED* — 3764/2026\n\n*Tender title:*\nUpgrade of the CCTV System at Aisha Bint Hamad Al-Attiyah Hospital / H.M.C./MTCS/518/2025 (RE-TENDER)\n\n*Ministry:* Hamad Medical Corporation\n*Awarded date:* 08/12/2026\n*Awarded amount:* QAR 398,123\n*Tender bond:* QAR 22,000\n*Total bidders:* 6 companies\n\n*Awarded companies:* (1)\n1. Flora Security systems — QAR 398,123\n\n*Technically opened companies:* (6)\n1. Flora Security systems\n2. TRAFFIC TECH (GULF)\n3. BLACK ARROW SECURITY SYSTEMS AND SERVICES W L L\n4. TECHNO Q FOR SECURITY SYSTEMS\n5. ADEPT TECH FOR SECURITY SERVICES AND EQUIPMENT\n6. JBK SECURITY EQUIPMENT\n\n*Financially opened companies:* (2)\n1. TECHNO Q FOR SECURITY SYSTEMS — QAR 368,212\n2. Flora Security systems — QAR 398,123\n\nhttps://volgetechnology.github.io/award-ledger/#/a/82",
+      "participants": [
+        {
+          "company": "Flora Security systems",
+          "cr": "58892",
+          "stage": "awarded",
+          "approvedValueQar": 398123,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Flora Security systems",
+          "cr": "58892",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "TRAFFIC TECH (GULF)",
+          "cr": "23003",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "BLACK ARROW SECURITY SYSTEMS AND SERVICES W L L",
+          "cr": "45043",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "TECHNO Q FOR SECURITY SYSTEMS",
+          "cr": "124712",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ADEPT TECH FOR SECURITY SERVICES AND EQUIPMENT",
+          "cr": "67006",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "JBK SECURITY EQUIPMENT",
+          "cr": "102217",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Flora Security systems",
+          "cr": "58892",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 398123,
+          "localValueRatio": 50.63,
+          "excluded": false
+        },
+        {
+          "company": "TECHNO Q FOR SECURITY SYSTEMS",
+          "cr": "124712",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 459150,
+          "localValueRatio": 39.25,
+          "excluded": false
+        },
+        {
+          "company": "Flora Security systems",
+          "cr": "58892",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 545607.6,
+          "localValueRatio": 50.63,
+          "excluded": false
+        },
+        {
+          "company": "Flora Security systems",
+          "cr": "58892",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 463732.13,
+          "localValueRatio": 50.63,
+          "excluded": false
+        },
+        {
+          "company": "TECHNO Q FOR SECURITY SYSTEMS",
+          "cr": "124712",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 516136,
+          "localValueRatio": 39.25,
+          "excluded": false
+        },
+        {
+          "company": "TECHNO Q FOR SECURITY SYSTEMS",
+          "cr": "124712",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 368212,
+          "localValueRatio": 39.25,
+          "excluded": false
+        },
+        {
+          "company": "Flora Security systems",
+          "cr": "58892",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 663228.13,
+          "localValueRatio": 50.63,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "tenderNumber": "2022/2026",
+      "customId": "MNQ-2022/2026",
+      "subject": "Provision of Strategic Planning and Academic Programs Quality Assessment Digital Platform for 38 Months",
+      "ministry": "Community College of Qatar",
+      "tenderType": "Public Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-06",
+      "sentAt": "2026-12-09T11:46:13.000Z",
+      "awardedAmountQar": 722900,
+      "tenderBondQar": 30000,
+      "participantCount": 2,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/658276",
+      "takeaway": "The price gap is unavailable.",
+      "messageSent": "🏆 *TENDER AWARDED* — 2022/2026\n\n*Tender title:*\nProvision of Strategic Planning and Academic Programs Quality Assessment Digital Platform for 38 Months\n\n*Ministry:* Community College of Qatar\n*Awarded date:* 06/12/2026\n*Awarded amount:* QAR 722,900\n*Tender bond:* QAR 30,000\n*Total bidders:* 2 companies\n\n*Awarded companies:* (1)\n1. Naseej for Technology LLC — QAR 722,900\n\n*Technically opened companies:* (2)\n1. Naseej for Technology LLC\n2. EBDAA DIGITAL TECHNOLOGY\n\n*Financially opened companies:* (1)\n1. Naseej for Technology LLC — QAR 722,900\n\n💡 The price gap is unavailable.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/81",
+      "participants": [
+        {
+          "company": "Naseej for Technology LLC",
+          "cr": "QFC/1962",
+          "stage": "awarded",
+          "approvedValueQar": 722900,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Naseej for Technology LLC",
+          "cr": "QFC/1962",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "EBDAA DIGITAL TECHNOLOGY",
+          "cr": "94209",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Naseej for Technology LLC",
+          "cr": "QFC/1962",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 722900,
+          "localValueRatio": null,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "tenderNumber": "4799/2026",
+      "customId": "MNQ-4799/2026",
+      "subject": "smart device management software maintenance project",
+      "ministry": "Ministry of Foreign Affairs",
+      "tenderType": "Limited Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-06",
+      "sentAt": "2026-12-09T11:41:50.000Z",
+      "awardedAmountQar": 678610,
+      "tenderBondQar": 38000,
+      "participantCount": 3,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/661053",
+      "takeaway": "With only three bidders, the winner was 9% cheaper than the next bid.",
+      "messageSent": "🏆 *TENDER AWARDED* — 4799/2026\n\n*Tender title:*\nsmart device management software maintenance project\n\n*Ministry:* Ministry of Foreign Affairs\n*Awarded date:* 06/12/2026\n*Awarded amount:* QAR 678,610\n*Tender bond:* QAR 38,000\n*Total bidders:* 3 companies\n\n*Awarded companies:* (1)\n1. ADVANCED BUSINESS COMPUTING W.L.L — QAR 678,610\n\n*Technically opened companies:* (3)\n1. ADVANCED BUSINESS COMPUTING W.L.L\n2. MANNAI TECHNOLOGIES\n3. QATAR DATAMATION SYSTEM\n\n*Financially opened companies:* (3)\n1. ADVANCED BUSINESS COMPUTING W.L.L — QAR 678,610\n2. MANNAI TECHNOLOGIES — QAR 747,000\n3. QATAR DATAMATION SYSTEM — QAR 790,000\n\n💡 With only three bidders, the winner was 9% cheaper than the next bid.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/80",
+      "participants": [
+        {
+          "company": "ADVANCED BUSINESS COMPUTING W.L.L",
+          "cr": "35384",
+          "stage": "awarded",
+          "approvedValueQar": 678610,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ADVANCED BUSINESS COMPUTING W.L.L",
+          "cr": "35384",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR DATAMATION SYSTEM",
+          "cr": "15928",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ADVANCED BUSINESS COMPUTING W.L.L",
+          "cr": "35384",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 678610,
+          "localValueRatio": 15.54,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 747000,
+          "localValueRatio": 87.97,
+          "excluded": false
+        },
+        {
+          "company": "QATAR DATAMATION SYSTEM",
+          "cr": "15928",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 790000,
+          "localValueRatio": 19.11,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "tenderNumber": "4949/2026",
+      "customId": "MNQ-4949/2026",
+      "subject": "DATA CENTER AND NETWORK INFRASTRUCTURE UPGRADE",
+      "ministry": "Civil and Governmental Development Bureau",
+      "tenderType": "Public Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-06",
+      "sentAt": "2026-12-09T11:38:21.000Z",
+      "awardedAmountQar": 8542481,
+      "tenderBondQar": 270000,
+      "participantCount": 11,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/661203",
+      "takeaway": "",
+      "messageSent": "🏆 *TENDER AWARDED* — 4949/2026\n\n*Tender title:*\nDATA CENTER AND NETWORK INFRASTRUCTURE UPGRADE\n\n*Ministry:* Civil and Governmental Development Bureau\n*Awarded date:* 06/12/2026\n*Awarded amount:* QAR 8,542,481\n*Tender bond:* QAR 270,000\n*Total bidders:* 11 companies\n\n*Awarded companies:* (1)\n1. MANNAI TECHNOLOGIES — QAR 8,542,481\n\n*Technically opened companies:* (11)\n1. QATAR DATAMATION SYSTEM\n2. I 4 IT SOLUTION W.L.L\n3. GULF BUSINESS MACHINES QATAR W L L\n4. QATAR ELECTRONIC SYSTEMS CO TE CHNO Q\n5. COMPUTER SUPPORT SYSTEMS\n6. ooredoo Q.P.S.C\n7. Diyar middle East\n8. MANNAI TECHNOLOGIES\n9. Information & Communication Technology W L.L\n10. NTT DATA BUSINESS SOLUTIONS\n11. VISTAS GLOBAL\n\n*Financially opened companies:* (2)\n1. GULF BUSINESS MACHINES QATAR W L L — QAR 8,454,000\n2. MANNAI TECHNOLOGIES — QAR 8,542,481\n\nhttps://volgetechnology.github.io/award-ledger/#/a/79",
+      "participants": [
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "awarded",
+          "approvedValueQar": 8542481,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR DATAMATION SYSTEM",
+          "cr": "15928",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "I 4 IT SOLUTION W.L.L",
+          "cr": "44540",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "GULF BUSINESS MACHINES QATAR W L L",
+          "cr": "12719",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR ELECTRONIC SYSTEMS CO TE CHNO Q",
+          "cr": "18116",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "COMPUTER SUPPORT SYSTEMS",
+          "cr": "12343",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ooredoo Q.P.S.C",
+          "cr": "21183",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Diyar middle East",
+          "cr": "40022",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Information & Communication Technology W L.L",
+          "cr": "31192",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "NTT DATA BUSINESS SOLUTIONS",
+          "cr": "75650",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "VISTAS GLOBAL",
+          "cr": "61876",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "GULF BUSINESS MACHINES QATAR W L L",
+          "cr": "12719",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 8454000,
+          "localValueRatio": 26.92,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 8542481,
+          "localValueRatio": 87.97,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "tenderNumber": "3236/2026",
+      "customId": "MNQ-3236/2026",
+      "subject": "Upgrade Endpoint Security Solution for 38 months",
+      "ministry": "Community College of Qatar",
+      "tenderType": "Public Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-03",
+      "sentAt": "2026-12-09T11:34:02.000Z",
+      "awardedAmountQar": 365000,
+      "tenderBondQar": 24000,
+      "participantCount": 14,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/659490",
+      "takeaway": "The winner was 28% cheaper than the best losing bid, indicating strong price competition.",
+      "messageSent": "🏆 *TENDER AWARDED* — 3236/2026\n\n*Tender title:*\nUpgrade Endpoint Security Solution for 38 months\n\n*Ministry:* Community College of Qatar\n*Awarded date:* 03/12/2026\n*Awarded amount:* QAR 365,000\n*Tender bond:* QAR 24,000\n*Total bidders:* 14 companies\n\n*Awarded companies:* (1)\n1. ALM Data Systems — QAR 365,000\n\n*Technically opened companies:* (14)\n1. MANNAI TRADING COMPANY\n2. EBLA COMPUTER CONSULTANCY\n3. Algo systems qatar\n4. ALM Data Systems\n5. Diyar middle East\n6. Qatar Computer Services Company\n7. QATAR DATAMATION SYSTEM\n8. Loons Group\n9. I 4 IT SOLUTION W.L.L\n10. TS Qatar Systems and Communications\n11. QATAR ELECTRONIC SYSTEMS CO TE CHNO Q\n12. TAMKEEN ALTAMAYYOZ FOR CONSULTING AND TECHNICAL SOLUTIONS\n13. Thasaamah Technology\n14. Dimension Data QFZ LLC\n\n*Financially opened companies:* (4)\n1. ALM Data Systems — QAR 365,000\n2. MANNAI TRADING COMPANY — QAR 505,150\n3. Diyar middle East — QAR 919,846\n4. Qatar Computer Services Company — QAR 2,017,008\n\n💡 The winner was 28% cheaper than the best losing bid, indicating strong price competition.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/78",
+      "participants": [
+        {
+          "company": "ALM Data Systems",
+          "cr": "130577",
+          "stage": "awarded",
+          "approvedValueQar": 365000,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TRADING COMPANY",
+          "cr": "8191",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "EBLA COMPUTER CONSULTANCY",
+          "cr": "18036",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Algo systems qatar",
+          "cr": "54606",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ALM Data Systems",
+          "cr": "130577",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Diyar middle East",
+          "cr": "40022",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Qatar Computer Services Company",
+          "cr": "6816",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR DATAMATION SYSTEM",
+          "cr": "15928",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Loons Group",
+          "cr": "58590",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "I 4 IT SOLUTION W.L.L",
+          "cr": "44540",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "TS Qatar Systems and Communications",
+          "cr": "40668",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "QATAR ELECTRONIC SYSTEMS CO TE CHNO Q",
+          "cr": "18116",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "TAMKEEN ALTAMAYYOZ FOR CONSULTING AND TECHNICAL SOLUTIONS",
+          "cr": "196017",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Thasaamah Technology",
+          "cr": "80633",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Dimension Data QFZ LLC",
+          "cr": "QFZ/149",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TRADING COMPANY",
+          "cr": "8191",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 1715224,
+          "localValueRatio": 19.91,
+          "excluded": false
+        },
+        {
+          "company": "ALM Data Systems",
+          "cr": "130577",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 365000,
+          "localValueRatio": 72.59,
+          "excluded": false
+        },
+        {
+          "company": "Diyar middle East",
+          "cr": "40022",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 919846,
+          "localValueRatio": 40.67,
+          "excluded": false
+        },
+        {
+          "company": "Qatar Computer Services Company",
+          "cr": "6816",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 2017008,
+          "localValueRatio": 28.03,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TRADING COMPANY",
+          "cr": "8191",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 505150,
+          "localValueRatio": 19.91,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "tenderNumber": "6085/2026",
+      "customId": "MNQ-6085/2026",
+      "subject": "Procurement of Tablets and bluetooth keyboard -20261621",
+      "ministry": "Primary Health Care Corporation",
+      "tenderType": "Bidding Less Than 200,000",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-01",
+      "sentAt": "2026-12-09T11:32:26.000Z",
+      "awardedAmountQar": 82411.99,
+      "tenderBondQar": 0,
+      "participantCount": 4,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/662340",
+      "takeaway": "Four bidders competed, but only one won the entire contract.",
+      "messageSent": "🏆 *TENDER AWARDED* — 6085/2026\n\n*Tender title:*\nProcurement of Tablets and bluetooth keyboard -20261621\n\n*Ministry:* Primary Health Care Corporation\n*Awarded date:* 01/12/2026\n*Awarded amount:* QAR 82,411.99\n*Total bidders:* 4 companies\n\n*Awarded companies:* (1)\n1. Qatari Marketing Co. — QAR 82,411.99\n\n*Technically opened companies:*\nnot published on the source report\n\n*Financially opened companies:* (4)\n1. Qatari Marketing Co. — QAR 82,411.99\n2. LULU HYPER MARKET TRADING COMPANY W L L\n3. ALMANA COMPUTER SERVICES\n4. MODERN HOME\n\n💡 Four bidders competed, but only one won the entire contract.\n\nhttps://volgetechnology.github.io/award-ledger/#/a/77",
+      "participants": [
+        {
+          "company": "Qatari Marketing Co.",
+          "cr": "13544/8",
+          "stage": "awarded",
+          "approvedValueQar": 82411.99,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Qatari Marketing Co.",
+          "cr": "13544/8",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 82411.99,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "LULU HYPER MARKET TRADING COMPANY W L L",
+          "cr": "24169",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ALMANA COMPUTER SERVICES",
+          "cr": "119420",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MODERN HOME",
+          "cr": "51",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        }
+      ]
+    },
     {
       "id": 75,
       "tenderNumber": "5995/2026",
