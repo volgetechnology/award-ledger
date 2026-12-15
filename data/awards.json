@@ -1,7 +1,153 @@
 {
-  "generatedAt": "2026-12-10T11:31:26.405Z",
+  "generatedAt": "2026-12-15T11:30:05.468Z",
   "source": "Monaqasat (Qatar MOF)",
   "awards": [
+    {
+      "id": 85,
+      "tenderNumber": "3001/2026",
+      "customId": "MNQ-3001/2026",
+      "subject": "Information Security Project for Vulnerability Detection and Cyber Penetration testing for 3 years",
+      "ministry": "General Authority Customs",
+      "tenderType": "Public Tender",
+      "sector": "Suppliers / Service Providers",
+      "awardedDate": "2026-12-15",
+      "sentAt": "2026-12-15T11:30:05.000Z",
+      "awardedAmountQar": 259200,
+      "tenderBondQar": 70000,
+      "participantCount": 11,
+      "awardedCount": 1,
+      "reportUrl": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderCompaniesDetails/659255",
+      "takeaway": "",
+      "messageSent": "🏆 *TENDER AWARDED* — 3001/2026\n\n*Tender title:*\nInformation Security Project for Vulnerability Detection and Cyber Penetration testing for 3 years\n\n*Ministry:* General Authority Customs\n*Awarded date:* 15/12/2026\n*Awarded amount:* QAR 259,200\n*Tender bond:* QAR 70,000\n*Total bidders:* 11 companies\n\n*Awarded companies:* (1)\n1. Cytomate solutions and services — QAR 259,200\n\n*Technically opened companies:* (11)\n1. Cytomate solutions and services\n2. OISSG CONSULTANCY\n3. MANNAI TECHNOLOGIES\n4. ALI BIN ALI TECHNOLOGY SOLUTIONS\n5. EY Consulting LLC\n6. Protiviti Member Firm Qatar LLC\n7. ALM Data Systems\n8. TUV RHEINLAND GULF\n9. Loons Group\n10. I 4 IT SOLUTION W.L.L\n11. GULF BUSINESS MACHINES QATAR W L L\n\n*Financially opened companies:* (2)\n1. Cytomate solutions and services — QAR 259,200\n2. Protiviti Member Firm Qatar LLC — QAR 550,000\n\nhttps://volgetechnology.github.io/award-ledger/#/a/85",
+      "participants": [
+        {
+          "company": "Cytomate solutions and services",
+          "cr": "160321",
+          "stage": "awarded",
+          "approvedValueQar": 259200,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Cytomate solutions and services",
+          "cr": "160321",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "OISSG CONSULTANCY",
+          "cr": "95843",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "MANNAI TECHNOLOGIES",
+          "cr": "36800",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ALI BIN ALI TECHNOLOGY SOLUTIONS",
+          "cr": "101091",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "EY Consulting LLC",
+          "cr": "QFC/00654",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Protiviti Member Firm Qatar LLC",
+          "cr": "QFC/00159",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "ALM Data Systems",
+          "cr": "130577",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "TUV RHEINLAND GULF",
+          "cr": "64903",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Loons Group",
+          "cr": "58590",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "I 4 IT SOLUTION W.L.L",
+          "cr": "44540",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "GULF BUSINESS MACHINES QATAR W L L",
+          "cr": "12719",
+          "stage": "technical",
+          "approvedValueQar": null,
+          "proposalAmountQar": null,
+          "localValueRatio": null,
+          "excluded": false
+        },
+        {
+          "company": "Cytomate solutions and services",
+          "cr": "160321",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 259200,
+          "localValueRatio": 83.73,
+          "excluded": false
+        },
+        {
+          "company": "Protiviti Member Firm Qatar LLC",
+          "cr": "QFC/00159",
+          "stage": "financial",
+          "approvedValueQar": null,
+          "proposalAmountQar": 550000,
+          "localValueRatio": 68.61,
+          "excluded": false
+        }
+      ]
+    },
     {
       "id": 84,
       "tenderNumber": "4019/2026",
